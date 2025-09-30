@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For My Mumma 💋
+</title>
+<style>
+  body{
+    margin:0;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    background: linear-gradient(135deg,#ffe0f7,#c6f2ff);
+    color:#444;
+    text-align:center;
+    overflow-x:hidden;
+  }
+
+  header{
+    padding:30px 15px;
+  }
+  header h1{
+    font-size:2.2rem;
+    margin:0;
+    color:#ff5da2;
+    text-shadow:1px 1px 3px rgba(255,93,162,0.3);
+  }
+  header p{
+    margin:10px auto;
+    font-size:1.1rem;
+    max-width:600px;
+  }
+
+  .hearts{
+    position:fixed;
+    top:0; left:0; right:0; bottom:0;
+    pointer-events:none;
+    z-index:-1;
+  }
+  .hearts span{
+    position:absolute;
+    display:block;
+    color:#ff5da2;
+    font-size:20px;
+    animation: float 6s linear infinite;
+    opacity:0.7;
+  }
+  @keyframes float{
+    0%{transform:translateY(0) rotate(0);}
+    100%{transform:translateY(-800px) rotate(360deg);}
+  }
+
+  .message{
+    background:white;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    max-width:600px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  }
+
+  .gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+    gap:12px;
+    max-width:800px;
+    margin:30px auto;
+    padding:0 20px;
+  }
+  .gallery img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.15);
+    transition:transform 0.3s ease;
+  }
+  .gallery img:hover{
+    transform:scale(1.05) rotate(-1deg);
+  }
+
+  footer{
+    margin:30px auto;
+    font-size:0.9rem;
+    color:#555;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1> 💖 For My Pihu baby 💖</h1>
+  <p>I never ever want you to feel left out. You mean so much to me and I’m super grateful we’re best friends again</p>
+</header>
+
+<div class="message">
+  <h2>Our Friendship</h2>
+  <p>
+    We eat shawarma, we workout together, we laugh we cry sab kiya hai bhai ✨  
+    You’re honestly one of the most important people in my life.  
+    This little page is just to remind you: *you’re loved, included, and never alone.*
+  </p>
+</div>
+
+<h2>📸 Our Cute Memories</h2>
+<div class="gallery">
+  <img src="123.jpg" alt="Memory 1">
+  <img src="2.jpg" alt="Memory 2">
+  <img src="5.jpg" alt="Memory 3">
+  <img src="4.jpg" alt="Memory 4">
+</div>
+
+<footer>Made with love <3 </footer>
+
+<!-- floating hearts -->
+<div class="hearts">
+  <span style="left:10%;animation-duration:7s;">💖</span>
+  <span style="left:25%;animation-duration:5s;font-size:24px;">💗</span>
+  <span style="left:40%;animation-duration:6s;font-size:18px;">💕</span>
+  <span style="left:60%;animation-duration:8s;font-size:22px;">💞</span>
+  <span style="left:80%;animation-duration:6s;">💝</span>
+</div>
+
+</body>
+</html>
